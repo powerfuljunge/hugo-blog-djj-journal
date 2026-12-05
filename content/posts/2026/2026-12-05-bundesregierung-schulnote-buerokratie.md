@@ -2,8 +2,8 @@
 title: "連邦政府の成績は4.5――なぜドイツ企業は改革に期待できないのか／第942号"
 description: "ドイツ企業が連邦政府につけた成績は3.0から4.5へ。日独の成績の違い、製造業が抱える手続きの負担、EUのルールと国内改革の関係を考えます。"
 author: "HARIBO先生"
-date: "2026-12-05T15:00:00+09:00"
-lastmod: "2026-12-05T15:00:00+09:00"
+date: "2026-12-05T14:54:00+09:00"
+lastmod: "2026-12-05T14:54:00+09:00"
 url: "/bundesregierung-schulnote-buerokratie"
 slug: "bundesregierung-schulnote-buerokratie"
 categories: ["政治"]
